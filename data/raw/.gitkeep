@@ -1,0 +1,5 @@
+# This file ensures the raw data directory is tracked by git
+# Place chest X-ray images in subdirectories: normal/ and pneumonia/
+
+
+
